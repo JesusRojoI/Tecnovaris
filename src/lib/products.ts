@@ -10,7 +10,6 @@ export interface Product {
   deliverables: { es: string[]; en: string[] };
   price: number;
   image: string;
-  featured?: boolean;
 }
 
 export const CUSTOM_PRODUCT_ID = 50;
@@ -27,8 +26,8 @@ export function isValidCustomAmount(value: number): boolean {
 }
 
 /**
- * Los títulos y las descripciones de los servicios se conservan tal cual del
- * sitio original (en español y en inglés), según las instrucciones del proyecto.
+ * Los títulos de los servicios se conservan tal cual; las descripciones,
+ * resultados y entregables están parafraseados con un nivel medio.
  */
 export const products: Product[] = [
   {
@@ -40,25 +39,25 @@ export const products: Product[] = [
       en: "Instant Response Micro-Activation",
     },
     description: {
-      es: "Un sistema ligero que permite responder automáticamente mensajes básicos sin intervención humana.",
-      en: "A lightweight system that answers basic messages automatically, with no human intervention.",
+      es: "Una solución sencilla que contesta los mensajes más comunes de forma automática, sin que nadie tenga que intervenir.",
+      en: "A simple setup that replies to routine messages on its own, without anyone stepping in.",
     },
     result: {
-      es: "El negocio responde de inmediato consultas repetitivas sin depender de una persona.",
-      en: "The business responds immediately to repetitive queries without depending on a person.",
+      es: "La empresa atiende al instante las preguntas frecuentes sin depender de que alguien responda.",
+      en: "Your company answers recurring questions right away, with no one needed to reply.",
     },
     deliverables: {
       es: [
-        "Configuración de respuestas automáticas (hasta 10 mensajes base)",
-        "Reglas de activación por palabra clave",
+        "Configuramos respuestas automáticas (hasta 10 mensajes base)",
+        "Reglas de activación mediante palabras clave",
         "Texto de respuestas optimizado",
-        "Archivo de configuración listo para integrar en WhatsApp o redes",
+        "Entregamos un archivo de configuración listo para usar en WhatsApp o redes sociales",
       ],
       en: [
-        "Automatic reply setup (up to 10 base messages)",
-        "Keyword-based activation rules",
+        "Auto-reply configuration (up to 10 base messages)",
+        "Activation rules driven by keywords",
         "Optimized response copy",
-        "Configuration file ready to integrate with WhatsApp or social networks",
+        "A configuration file ready to plug into WhatsApp or social networks",
       ],
     },
     price: 500,
@@ -84,25 +83,25 @@ export const products: Product[] = [
       en: "Autonomous Inbound Request Sorting",
     },
     description: {
-      es: "Sistema que organiza automáticamente los mensajes o solicitudes que recibe una empresa.",
-      en: "A system that automatically organizes the messages and requests your company receives.",
+      es: "Una herramienta que clasifica por sí sola los mensajes y solicitudes que llegan a tu empresa.",
+      en: "A tool that sorts incoming messages and requests for your company automatically.",
     },
     result: {
-      es: "Los mensajes dejan de llegar desordenados y se presentan organizados por tipo.",
-      en: "Messages stop arriving disorderly and are presented organized by type.",
+      es: "Los mensajes llegan agrupados por categoría en lugar de forma desordenada.",
+      en: "Messages arrive grouped by category instead of in a random order.",
     },
     deliverables: {
       es: [
-        "Flujo de clasificación de mensajes",
-        "Categorías personalizadas (ej. ventas, soporte, urgente)",
+        "Diseño del flujo que clasifica los mensajes",
+        "Categorías a tu medida (por ejemplo: ventas, soporte, urgente)",
         "Lógica de priorización",
-        "Documento de estructura del sistema",
+        "Documento con la estructura del sistema",
       ],
       en: [
-        "Message classification flow",
-        "Custom categories (e.g. sales, support, urgent)",
+        "A flow that classifies incoming messages",
+        "Tailored categories (e.g. sales, support, urgent)",
         "Prioritization logic",
-        "System structure document",
+        "A document describing the system structure",
       ],
     },
     price: 1150,
@@ -117,25 +116,25 @@ export const products: Product[] = [
       en: "Scheduled Messaging Architecture",
     },
     description: {
-      es: "Sistema que estructura el envío de mensajes en diferentes momentos del proceso comercial.",
-      en: "A system that structures message delivery at different moments of the sales process.",
+      es: "Organiza los envíos de mensajes para cada etapa del proceso de ventas.",
+      en: "It organizes when messages go out during each stage of the sales cycle.",
     },
     result: {
-      es: "Los clientes reciben seguimiento sin que el negocio lo haga manualmente.",
-      en: "Customers receive follow-up without the business doing it manually.",
+      es: "Los clientes reciben seguimiento automático sin que tu equipo lo haga a mano.",
+      en: "Customers get follow-ups without your team doing them by hand.",
     },
     deliverables: {
       es: [
-        "Secuencia de mensajes automatizados (hasta 5 etapas)",
-        "Flujo de seguimiento para clientes",
-        "Plantillas de comunicación listas para uso",
-        "Mapa del recorrido del cliente",
+        "Secuencia de mensajes automáticos (hasta 5 etapas)",
+        "Flujo de seguimiento de clientes",
+        "Plantillas de comunicación listas para usar",
+        "Mapa del recorrido que sigue el cliente",
       ],
       en: [
-        "Automated message sequence (up to 5 stages)",
-        "Customer follow-up flow",
-        "Ready-to-use communication templates",
-        "Customer journey map",
+        "Sequence of automated messages (up to 5 stages)",
+        "A follow-up flow for customers",
+        "Communication templates you can use right away",
+        "A map of the customer journey",
       ],
     },
     price: 2400,
@@ -150,25 +149,25 @@ export const products: Product[] = [
       en: "Lead Capture & Filtering Engine",
     },
     description: {
-      es: "Sistema que identifica y separa clientes potenciales reales de contactos no calificados.",
-      en: "A system that identifies real potential customers and separates them from unqualified contacts.",
+      es: "Detecta y separa los prospectos con potencial de los contactos que no califican.",
+      en: "It spots genuine prospects and filters out contacts that don't qualify.",
     },
     result: {
-      es: "Solo los contactos con potencial comercial pasan al equipo de ventas.",
-      en: "Only contacts with commercial potential move on to the sales team.",
+      es: "Únicamente los contactos con posibilidades de negocio llegan al equipo comercial.",
+      en: "Only leads with real business potential reach your sales team.",
     },
     deliverables: {
       es: [
-        "Formulario inteligente de captura",
-        "Sistema de clasificación de leads",
-        "Filtro de calidad de prospectos",
-        "Base estructurada de contactos",
+        "Formulario inteligente para captar contactos",
+        "Mecanismo que clasifica los leads",
+        "Filtro que evalúa la calidad de los prospectos",
+        "Base de datos organizada de contactos",
       ],
       en: [
-        "Smart capture form",
-        "Lead scoring system",
-        "Prospect quality filter",
-        "Structured contact database",
+        "An intelligent lead capture form",
+        "A system that scores leads",
+        "A filter that checks prospect quality",
+        "An organized contact database",
       ],
     },
     price: 4900,
@@ -183,25 +182,25 @@ export const products: Product[] = [
       en: "Smart Operational Reminder System",
     },
     description: {
-      es: "Automatización que evita olvidos internos mediante alertas programadas.",
-      en: "Automation that prevents internal misses through scheduled alerts.",
+      es: "Alertas automáticas que previenen olvidos dentro de tu equipo.",
+      en: "Scheduled alerts that keep your team from overlooking internal tasks.",
     },
     result: {
-      es: "La empresa ejecuta tareas a tiempo sin depender de seguimiento manual.",
-      en: "The company executes tasks on time without relying on manual follow-up.",
+      es: "Las tareas se ejecutan en su plazo sin seguimiento manual.",
+      en: "Tasks are completed on schedule with no manual chasing.",
     },
     deliverables: {
       es: [
-        "Sistema de recordatorios automáticos",
-        "Configuración de tareas recurrentes",
-        "Alertas por correo o notificación",
-        "Calendario operativo estructurado",
+        "Recordatorios automáticos configurados",
+        "Configuración de tareas que se repiten",
+        "Alertas por correo electrónico o notificación",
+        "Calendario operativo organizado",
       ],
       en: [
-        "Automatic reminder system",
-        "Recurring task setup",
-        "Email or notification alerts",
-        "Structured operations calendar",
+        "A system of automatic reminders",
+        "Setup for tasks that repeat",
+        "Alerts via email or notifications",
+        "An organized operations calendar",
       ],
     },
     price: 8750,
@@ -216,25 +215,25 @@ export const products: Product[] = [
       en: "Total Sync Across Digital Tools",
     },
     description: {
-      es: "Conexión entre plataformas para que la información fluya automáticamente entre sistemas.",
-      en: "Connection between platforms so information flows automatically across systems.",
+      es: "Enlazamos tus plataformas para que los datos se actualicen entre sistemas sin intervención.",
+      en: "We link your platforms so data moves between systems on its own.",
     },
     result: {
-      es: "La información se actualiza en todos los sistemas sin duplicidad.",
-      en: "Information updates across every system with no duplicates.",
+      es: "Los datos quedan al día en cada sistema y no se repiten.",
+      en: "Data stays current in all systems and isn't repeated.",
     },
     deliverables: {
       es: [
-        "Integración entre 2 a 4 plataformas (CRM, email, formularios, etc.)",
+        "Conexión entre 2 y 4 plataformas (CRM, correo, formularios, etc.)",
         "Flujo de datos automatizado",
-        "Mapeo de campos de información",
-        "Documento de arquitectura de integración",
+        "Mapeo de los campos de información",
+        "Documento con la arquitectura de la integración",
       ],
       en: [
-        "Integration across 2 to 4 platforms (CRM, email, forms, etc.)",
+        "Connection of 2 to 4 platforms (CRM, email, forms, etc.)",
         "Automated data flow",
-        "Information field mapping",
-        "Integration architecture document",
+        "Mapping of information fields",
+        "A document detailing the integration architecture",
       ],
     },
     price: 14300,
@@ -249,25 +248,25 @@ export const products: Product[] = [
       en: "Customer Behavior Tracking System",
     },
     description: {
-      es: "Automatización que responde según el comportamiento del cliente dentro del proceso de compra.",
-      en: "Automation that responds to customer behavior throughout the buying process.",
+      es: "Responde automáticamente según cómo actúa el cliente durante el proceso de compra.",
+      en: "It reacts automatically to how customers behave while they buy.",
     },
     result: {
-      es: "El sistema reacciona automáticamente al comportamiento del cliente.",
-      en: "The system reacts automatically to customer behavior.",
+      es: "El sistema reacciona solo a las acciones del cliente.",
+      en: "The system responds on its own to customer actions.",
     },
     deliverables: {
       es: [
-        "Reglas de comportamiento del usuario",
-        "Flujos de respuesta automática por acción",
-        "Segmentación dinámica de clientes",
-        "Sistema de seguimiento de interacción",
+        "Reglas basadas en el comportamiento del usuario",
+        "Flujos de respuesta automática según la acción",
+        "Segmentación dinámica de los clientes",
+        "Registro de seguimiento de las interacciones",
       ],
       en: [
-        "User behavior rules",
-        "Automatic response flows by action",
-        "Dynamic customer segmentation",
-        "Interaction tracking system",
+        "Rules based on user behavior",
+        "Automated reply flows triggered by each action",
+        "Dynamic grouping of customers",
+        "A system that tracks interactions",
       ],
     },
     price: 21900,
@@ -282,23 +281,23 @@ export const products: Product[] = [
       en: "Multichannel Automation Infrastructure",
     },
     description: {
-      es: "Sistema que conecta varios canales de comunicación en una sola operación automatizada.",
-      en: "A system that connects several communication channels into a single automated operation.",
+      es: "Unifica varios canales de comunicación en una sola operación automática.",
+      en: "Several communication channels are brought together into one automated workflow.",
     },
     result: {
-      es: "Todos los canales trabajan como un solo sistema.",
-      en: "All channels work as a single system.",
+      es: "Los canales operan de forma conjunta, como una sola unidad.",
+      en: "Every channel operates as one coordinated unit.",
     },
     deliverables: {
       es: [
-        "Integración de canales (correo, WhatsApp, formularios, CRM)",
-        "Flujo centralizado de comunicación",
+        "Conexión de canales (correo, WhatsApp, formularios, CRM)",
+        "Flujo de comunicación centralizado",
         "Panel de control básico",
         "Documentación de uso",
       ],
       en: [
-        "Channel integration (email, WhatsApp, forms, CRM)",
-        "Centralized communication flow",
+        "Connection of channels (email, WhatsApp, forms, CRM)",
+        "A centralized flow for communication",
         "Basic control panel",
         "Usage documentation",
       ],
@@ -315,25 +314,25 @@ export const products: Product[] = [
       en: "Internal Process Orchestration Platform",
     },
     description: {
-      es: "Sistema que coordina procesos internos de la empresa de forma automatizada.",
-      en: "A system that coordinates your company's internal processes automatically.",
+      es: "Los procesos internos de tu empresa se coordinan de manera automática.",
+      en: "Internal processes across your company are coordinated automatically.",
     },
     result: {
-      es: "Los procesos internos se ejecutan de forma automática y ordenada.",
-      en: "Internal processes run automatically and in order.",
+      es: "Los procesos internos se ejecutan solos y en orden.",
+      en: "Processes run on their own and follow a clear sequence.",
     },
     deliverables: {
       es: [
-        "Diseño de procesos internos digitalizados",
-        "Automatización de flujos operativos",
-        "Panel de gestión de procesos",
-        "Manual operativo del sistema",
+        "Diseño de los procesos internos en formato digital",
+        "Automatización de los flujos operativos",
+        "Panel para gestionar los procesos",
+        "Manual de operación del sistema",
       ],
       en: [
-        "Digital internal process design",
-        "Operational workflow automation",
-        "Process management dashboard",
-        "System operations manual",
+        "Design of internal processes in digital form",
+        "Automation of operational workflows",
+        "A dashboard for managing processes",
+        "An operations manual for the system",
       ],
     },
     price: 52600,
@@ -348,32 +347,31 @@ export const products: Product[] = [
       en: "Enterprise Intelligent Operations Core",
     },
     description: {
-      es: "Sistema avanzado que centraliza la operación de la empresa con lógica automatizada.",
-      en: "An advanced system that centralizes company operations with automated logic.",
+      es: "Centraliza toda la operación de tu empresa con lógica automática y avanzada.",
+      en: "All company operations are centralized through advanced automated logic.",
     },
     result: {
-      es: "La empresa opera con un sistema central que ejecuta y coordina decisiones operativas.",
-      en: "The company runs on a central system that executes and coordinates operational decisions.",
+      es: "Tu empresa funciona con un sistema central que ejecuta y coordina las decisiones.",
+      en: "Your company operates from a central hub that carries out and coordinates decisions.",
     },
     deliverables: {
       es: [
-        "Arquitectura completa del sistema empresarial",
-        "Automatización de procesos críticos",
-        "Integración de datos operativos",
-        "Panel ejecutivo de control",
+        "Arquitectura completa del sistema para empresas",
+        "Automatización de los procesos críticos",
+        "Integración de los datos operativos",
+        "Panel de control para la dirección",
         "Documentación técnica completa",
       ],
       en: [
-        "Complete enterprise system architecture",
-        "Critical process automation",
-        "Operational data integration",
-        "Executive control dashboard",
+        "Full architecture for the enterprise system",
+        "Automation of critical processes",
+        "Integration of operational data",
+        "A control dashboard for executives",
         "Full technical documentation",
       ],
     },
     price: 90000,
     image: "/cover-10.jpg",
-    featured: true,
   },
 ];
 

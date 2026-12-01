@@ -6,18 +6,12 @@ import { useCart } from "@/components/CartProvider";
 import { useLanguage } from "@/components/LanguageProvider";
 import { CUSTOM_PRODUCT_ID, formatPrice, type Product } from "@/lib/products";
 
-export function ProductCard({
-  product,
-  featured = false,
-}: {
-  product: Product;
-  featured?: boolean;
-}) {
+export function ProductCard({ product }: { product: Product }) {
   const { lang, t } = useLanguage();
   const { add } = useCart();
 
   return (
-    <article className={`card ${featured ? "card--feature" : ""}`}>
+    <article className="card">
       <div className="card__cover">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={product.image} alt={product.title[lang]} loading="lazy" decoding="async" />

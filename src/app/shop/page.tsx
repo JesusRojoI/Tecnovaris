@@ -44,7 +44,7 @@ export default function ShopPage() {
         <div className="cards cards--shop">
           {sorted.map((product, i) => (
             <Reveal key={product.id} delay={(i % 3) * 50}>
-              <ProductCard product={product} featured={product.featured} />
+              <ProductCard product={product} />
             </Reveal>
           ))}
         </div>

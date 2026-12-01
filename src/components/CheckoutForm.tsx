@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { Icon } from "@/components/Icons";
-import { useCart } from "@/components/CartProvider";
+import { useCart, type CartLine } from "@/components/CartProvider";
 import { useLanguage } from "@/components/LanguageProvider";
 import {
   CUSTOM_PRODUCT_ID,
@@ -63,16 +63,20 @@ export function CheckoutForm() {
     }
   }, []);
 
+  /** Nombre del concepto, usado tanto en el ticket visual como en el pago/correo. */
+  const lineName = useCallback(
+    (line: CartLine) =>
+      line.id === CUSTOM_PRODUCT_ID
+        ? quote
+          ? t("checkout.quoteItem", { id: quote.quoteId })
+          : t("checkout.customItem")
+        : line.product.title[lang],
+    [lang, quote, t]
+  );
+
   const items = useMemo(
-    () =>
-      lines.map((line) =>
-        line.id === CUSTOM_PRODUCT_ID
-          ? quote
-            ? t("checkout.quoteItem", { id: quote.quoteId })
-            : t("checkout.customItem")
-          : `${line.product.title[lang]} × ${line.qty}`
-      ),
-    [lines, lang, quote, t]
+    () => lines.map((line) => `${lineName(line)} × ${line.qty}`),
+    [lines, lineName]
   );
 
   // El monto a medida es una línea del carrito: su valor es el subtotal y
@@ -102,12 +106,7 @@ export function CheckoutForm() {
       items,
       receipt: {
         lines: lines.map((line) => ({
-          name:
-            line.id === CUSTOM_PRODUCT_ID
-              ? quote
-                ? t("checkout.quoteItem", { id: quote.quoteId })
-                : t("checkout.customItem")
-              : line.product.title[lang],
+          name: lineName(line),
           qty: line.qty,
           unitPrice: line.unitPrice,
           lineTotal: line.lineTotal,
@@ -371,9 +370,22 @@ export function CheckoutForm() {
 
       <aside className="checkout__summary">
         <h3>{t("checkout.summary")}</h3>
-        <ul>
-          {items.map((item, i) => <li key={i}>{item}</li>)}
-        </ul>
+        <div className="sum-items">
+          {lines.map((line) => (
+            <div className="sum-item" key={line.id}>
+              <div className="sum-item__row">
+                <span className="sum-item__name">{lineName(line)}</span>
+                <span className="sum-item__qty">× {line.qty}</span>
+              </div>
+              <div className="sum-item__row sum-item__row--price">
+                <span className="sum-item__unit">
+                  {t("email.unitPrice")}: {formatPrice(line.unitPrice, lang, true)}
+                </span>
+                <b className="sum-item__amount">{formatPrice(line.lineTotal, lang, true)}</b>
+              </div>
+            </div>
+          ))}
+        </div>
         <div className="sum-line"><span>{t("cart.subtotal")}</span><b>{formatPrice(net, lang, true)}</b></div>
         <div className="sum-line"><span>{t("cart.tax")}</span><b>{formatPrice(iva, lang, true)}</b></div>
         <div className="sum-line sum-line--total"><span>{t("cart.total")}</span><b>{formatPrice(payable, lang, true)}</b></div>
