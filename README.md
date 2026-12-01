@@ -7,7 +7,7 @@ Réplica de `mossraven.com` con identidad visual propia (paleta verde azulado + 
 ```bash
 npm install
 npm run dev     # http://localhost:4018
-npm run build
+npm run build   caca
 npm start       # http://localhost:4018
 ```
 
