@@ -39,8 +39,8 @@ export const products: Product[] = [
       en: "Instant Response Micro-Activation",
     },
     description: {
-      es: "Una solución sencilla que contesta los mensajes más comunes de forma automática, sin que nadie tenga que intervenir.",
-      en: "A simple setup that replies to routine messages on its own, without anyone stepping in.",
+      es: "Un sistema ligero que permite responder automáticamente mensajes básicos sin intervención humana.",
+      en: "A lightweight system that answers basic messages automatically, with no human intervention.",
     },
     result: {
       es: "La empresa atiende al instante las preguntas frecuentes sin depender de que alguien responda.",
@@ -83,8 +83,8 @@ export const products: Product[] = [
       en: "Autonomous Inbound Request Sorting",
     },
     description: {
-      es: "Una herramienta que clasifica por sí sola los mensajes y solicitudes que llegan a tu empresa.",
-      en: "A tool that sorts incoming messages and requests for your company automatically.",
+      es: "Sistema que organiza automáticamente los mensajes o solicitudes que recibe una empresa.",
+      en: "A system that automatically organizes the messages and requests your company receives.",
     },
     result: {
       es: "Los mensajes llegan agrupados por categoría en lugar de forma desordenada.",
@@ -116,8 +116,8 @@ export const products: Product[] = [
       en: "Scheduled Messaging Architecture",
     },
     description: {
-      es: "Organiza los envíos de mensajes para cada etapa del proceso de ventas.",
-      en: "It organizes when messages go out during each stage of the sales cycle.",
+      es: "Sistema que estructura el envío de mensajes en diferentes momentos del proceso comercial.",
+      en: "A system that structures message delivery at different moments of the sales process.",
     },
     result: {
       es: "Los clientes reciben seguimiento automático sin que tu equipo lo haga a mano.",
@@ -149,8 +149,8 @@ export const products: Product[] = [
       en: "Lead Capture & Filtering Engine",
     },
     description: {
-      es: "Detecta y separa los prospectos con potencial de los contactos que no califican.",
-      en: "It spots genuine prospects and filters out contacts that don't qualify.",
+      es: "Sistema que identifica y separa clientes potenciales reales de contactos no calificados.",
+      en: "A system that identifies real potential customers and separates them from unqualified contacts.",
     },
     result: {
       es: "Únicamente los contactos con posibilidades de negocio llegan al equipo comercial.",
@@ -182,8 +182,8 @@ export const products: Product[] = [
       en: "Smart Operational Reminder System",
     },
     description: {
-      es: "Alertas automáticas que previenen olvidos dentro de tu equipo.",
-      en: "Scheduled alerts that keep your team from overlooking internal tasks.",
+      es: "Automatización que evita olvidos internos mediante alertas programadas.",
+      en: "Automation that prevents internal misses through scheduled alerts.",
     },
     result: {
       es: "Las tareas se ejecutan en su plazo sin seguimiento manual.",
@@ -215,8 +215,8 @@ export const products: Product[] = [
       en: "Total Sync Across Digital Tools",
     },
     description: {
-      es: "Enlazamos tus plataformas para que los datos se actualicen entre sistemas sin intervención.",
-      en: "We link your platforms so data moves between systems on its own.",
+      es: "Conexión entre plataformas para que la información fluya automáticamente entre sistemas.",
+      en: "Connection between platforms so information flows automatically across systems.",
     },
     result: {
       es: "Los datos quedan al día en cada sistema y no se repiten.",
@@ -248,8 +248,8 @@ export const products: Product[] = [
       en: "Customer Behavior Tracking System",
     },
     description: {
-      es: "Responde automáticamente según cómo actúa el cliente durante el proceso de compra.",
-      en: "It reacts automatically to how customers behave while they buy.",
+      es: "Automatización que responde según el comportamiento del cliente dentro del proceso de compra.",
+      en: "Automation that responds to customer behavior throughout the buying process.",
     },
     result: {
       es: "El sistema reacciona solo a las acciones del cliente.",
@@ -281,8 +281,8 @@ export const products: Product[] = [
       en: "Multichannel Automation Infrastructure",
     },
     description: {
-      es: "Unifica varios canales de comunicación en una sola operación automática.",
-      en: "Several communication channels are brought together into one automated workflow.",
+      es: "Sistema que conecta varios canales de comunicación en una sola operación automatizada.",
+      en: "A system that connects several communication channels into a single automated operation.",
     },
     result: {
       es: "Los canales operan de forma conjunta, como una sola unidad.",
@@ -314,8 +314,8 @@ export const products: Product[] = [
       en: "Internal Process Orchestration Platform",
     },
     description: {
-      es: "Los procesos internos de tu empresa se coordinan de manera automática.",
-      en: "Internal processes across your company are coordinated automatically.",
+      es: "Sistema que coordina procesos internos de la empresa de forma automatizada.",
+      en: "A system that coordinates your company's internal processes automatically.",
     },
     result: {
       es: "Los procesos internos se ejecutan solos y en orden.",
@@ -347,8 +347,8 @@ export const products: Product[] = [
       en: "Enterprise Intelligent Operations Core",
     },
     description: {
-      es: "Centraliza toda la operación de tu empresa con lógica automática y avanzada.",
-      en: "All company operations are centralized through advanced automated logic.",
+      es: "Sistema avanzado que centraliza la operación de la empresa con lógica automatizada.",
+      en: "An advanced system that centralizes company operations with automated logic.",
     },
     result: {
       es: "Tu empresa funciona con un sistema central que ejecuta y coordina las decisiones.",

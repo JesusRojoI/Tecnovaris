@@ -8,17 +8,14 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { SITE } from "@/lib/site";
 
 function PayBadge({ src, label }: { src: string; label: string }) {
-  const [loaded, setLoaded] = useState(false);
+  const [failed, setFailed] = useState(false);
+  if (failed) {
+    return <span className="pay-badge pay-badge--text">{label}</span>;
+  }
   return (
     <span className="pay-badge-wrap">
-      <span className={`pay-badge pay-badge--text ${loaded ? "is-hidden" : ""}`}>{label}</span>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={src}
-        alt={label}
-        className={`pay-badge ${loaded ? "" : "is-hidden"}`}
-        onLoad={() => setLoaded(true)}
-      />
+      <img src={src} alt={label} className="pay-badge" onError={() => setFailed(true)} />
     </span>
   );
 }

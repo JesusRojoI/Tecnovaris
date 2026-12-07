@@ -392,9 +392,11 @@ export function CheckoutForm() {
         <div className="checkout__paymarks">
           <span>{t("footer.secure")}</span>
           {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/visa.svg" alt="Visa" onError={(e) => { e.currentTarget.style.display = "none"; }} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/etomin.svg" alt="Etomin" onError={(e) => { e.currentTarget.style.display = "none"; }} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/secure.svg" alt={t("footer.secure")} onError={(e) => { e.currentTarget.style.display = "none"; }} />
+          <img src="/mastercard.svg" alt="Mastercard" onError={(e) => { e.currentTarget.style.display = "none"; }} />
         </div>
       </aside>
     </div>
