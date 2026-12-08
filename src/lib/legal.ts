@@ -18,37 +18,37 @@ export const legalDocs: LegalDoc[] = [
     slug: "aviso-de-privacidad",
     title: { es: "Aviso de Privacidad", en: "Privacy Notice" },
     updated: {
-      es: "Actualizado el 29/06/2026. Este texto es orientativo; el comercio confirmará la información definitiva.",
-      en: "Updated on 29/06/2026. This text is a draft; the store will confirm the final details.",
+      es: "Revisado el 29/06/2026. Este borrador es orientativo; la tienda confirmará los datos finales.",
+      en: "Reviewed on 29/06/2026. This draft is a guide; the store will confirm the final details.",
     },
     sections: [
       {
         heading: { es: "Responsable", en: "Data controller" },
         paragraphs: [
           {
-            es: "Tecnovaris — Automatización Empresarial con IA (en adelante, «Tecnovaris») protege la información personal de quienes contratan nuestros servicios de automatización. Este aviso se publica para cumplir con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).",
-            en: "Tecnovaris — Enterprise AI Automation (hereinafter, “Tecnovaris”) safeguards the personal information of those who hire our automation services. This notice is published to comply with the Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP).",
+            es: "Tecnovaris — Automatización Empresarial con IA (en adelante, «Tecnovaris») custodia los datos personales de nuestra clientela cuando contrata servicios de automatización. Emitimos este aviso para cumplir con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).",
+            en: "Tecnovaris — Enterprise AI Automation (hereinafter, “Tecnovaris”) looks after the personal details of our clients when they hire automation services. This notice is issued to comply with the Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP).",
           },
           {
-            es: "El tratamiento de sus datos está a cargo de Tecnovaris, con domicilio en Av. Paseo de la Reforma 250, Piso 9, Col. Juárez, Cuauhtémoc, 06600, Ciudad de México. Para cualquier consulta al respecto, escriba a hello@tecnovaris.com.mx.",
-            en: "Your data is processed by Tecnovaris, with address at Av. Paseo de la Reforma 250, Piso 9, Col. Juárez, Cuauhtémoc, 06600, Ciudad de México. For any questions about it, you may write to hello@tecnovaris.com.mx.",
+            es: "La responsable del tratamiento de sus datos es Tecnovaris, domiciliada en Av. Paseo de la Reforma 250, Piso 9, Col. Juárez, Cuauhtémoc, 06600, Ciudad de México. Para cualquier gestión relacionada, escriba a hello@tecnovaris.com.mx.",
+            en: "The party responsible for handling your data is Tecnovaris, with address at Av. Paseo de la Reforma 250, Piso 9, Col. Juárez, Cuauhtémoc, 06600, Ciudad de México. For any related requests, write to hello@tecnovaris.com.mx.",
           },
         ],
       },
       {
         heading: { es: "Datos que recabamos", en: "Data we collect" },
         bullets: [
-          { es: "Identidad y contacto: nombre, correo electrónico y teléfono.", en: "Identity and contact: name, email address and phone number." },
-          { es: "Datos para emitir el CFDI: razón social, RFC, régimen fiscal y domicilio.", en: "Details needed for CFDI invoicing: company name, tax ID, tax regime and address." },
-          { es: "Información operativa: datos que necesitamos para diseñar y entregar el servicio contratado.", en: "Operational information: data we need to design and deliver the contracted service." },
+          { es: "Datos de identificación: nombre, correo electrónico y teléfono.", en: "Identification details: name, email address and phone number." },
+          { es: "Información fiscal para el CFDI: razón social, RFC, régimen y domicilio.", en: "Fiscal details for the CFDI: company name, tax ID, regime and address." },
+          { es: "Datos de trabajo: los necesarios para diseñar y entregar lo contratado.", en: "Working data: whatever is needed to design and deliver what was contracted." },
         ],
       },
       {
         heading: { es: "Finalidades", en: "Purposes" },
         paragraphs: [
           {
-            es: "Sus datos se usan para prestar y dar seguimiento a los servicios contratados, generar comprobantes fiscales, brindar soporte y, cuando corresponda, informarle sobre nuestros servicios. No los empleamos con otros fines sin su autorización.",
-            en: "Your data is used to provide and follow up on contracted services, generate tax receipts, offer support and, where applicable, tell you about our services. We do not employ them for other purposes without your authorization.",
+            es: "Empleamos la información para ejecutar y acompañar los servicios contratados, emitir comprobantes, atender soporte y, si procede, comunicarle novedades sobre lo que ofrecemos. Sin su autorización no la destinamos a otros usos.",
+            en: "We use the information to carry out and follow up on contracted services, issue receipts, provide support and, where appropriate, tell you about our offerings. Without your authorization we do not use it for anything else.",
           },
         ],
       },
@@ -56,8 +56,8 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Transferencias", en: "Transfers" },
         paragraphs: [
           {
-            es: "No compartimos su información con terceros sin su autorización, excepto cuando la ley lo exige o cuando es necesario para procesar pagos mediante nuestra pasarela.",
-            en: "We do not share your information with third parties without your authorization, except when required by law or when needed to process payments through our gateway.",
+            es: "Su información no se entrega a terceros salvo autorización, requisito legal o cuando hacerlo sea indispensable para gestionar el cobro a través de la pasarela.",
+            en: "Your information is not passed to third parties unless you authorize it, the law requires it, or it is essential to process payment through our gateway.",
           },
         ],
       },
@@ -65,15 +65,15 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Derechos ARCO", en: "ARCO rights" },
         paragraphs: [
           {
-            es: "Puede ejercer sus derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) y retirar su autorización enviando una solicitud a hello@tecnovaris.com.mx.",
-            en: "You may exercise your ARCO rights (Access, Rectification, Cancellation and Opposition) and withdraw your authorization by sending a request to hello@tecnovaris.com.mx.",
+            es: "Para ejercer sus derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) o retirar el consentimiento, envíe su solicitud a hello@tecnovaris.com.mx.",
+            en: "To exercise your ARCO rights (Access, Rectification, Cancellation and Opposition) or withdraw consent, send your request to hello@tecnovaris.com.mx.",
           },
         ],
       },
       {
         heading: { es: "Cambios al aviso", en: "Changes to this notice" },
         paragraphs: [
-          { es: "Los cambios a este Aviso de Privacidad se publicarán en esta misma página.", en: "Changes to this Privacy Notice will be posted on this same page." },
+          { es: "Toda modificación del presente aviso se dará a conocer en esta misma página.", en: "Any amendment to this Privacy Notice will be made known on this same page." },
         ],
       },
     ],
@@ -82,20 +82,20 @@ export const legalDocs: LegalDoc[] = [
     slug: "terminos-y-condiciones",
     title: { es: "Términos y Condiciones", en: "Terms & Conditions" },
     updated: {
-      es: "Actualizado el 29/06/2026. Este texto es orientativo; el comercio confirmará la información definitiva.",
-      en: "Updated on 29/06/2026. This text is a draft; the store will confirm the final details.",
+      es: "Revisado el 29/06/2026. Este borrador es orientativo; la tienda confirmará los datos finales.",
+      en: "Reviewed on 29/06/2026. This draft is a guide; the store will confirm the final details.",
     },
     sections: [
       {
         heading: { es: "Objeto", en: "Scope" },
         paragraphs: [
           {
-            es: "Estos Términos establecen las condiciones para contratar los servicios que Tecnovaris — Automatización Empresarial con IA («Tecnovaris») ofrece en este sitio. Al realizar un pedido, usted los acepta.",
-            en: "These Terms set the conditions for hiring the services that Tecnovaris — Enterprise AI Automation (“Tecnovaris”) offers on this site. Placing an order means you accept them.",
+            es: "El presente documento fija las reglas para contratar los servicios que Tecnovaris — Automatización Empresarial con IA («Tecnovaris») publica aquí. Al efectuar un pedido, usted las acepta.",
+            en: "This document sets the rules for hiring the services Tecnovaris — Enterprise AI Automation (“Tecnovaris”) lists here. Placing an order means you agree to them.",
           },
           {
-            es: "Tecnovaris ofrece servicios de automatización con IA para empresas. Cada publicación indica su alcance y entregables. Se trata de servicios digitales y de consultoría, por lo que no se envían bienes físicos.",
-            en: "Tecnovaris offers AI automation services for businesses. Every listing states its scope and deliverables. These are digital and consulting services, so no physical goods are shipped.",
+            es: "Nuestra actividad consiste en automatizaciones con IA dirigidas a empresas. En cada ficha se detalla qué comprende y qué se entrega. Son servicios digitales y de consultoría, sin envío de artículos materiales.",
+            en: "Our work consists of AI automations for businesses. Each listing spells out what it covers and what is delivered. These are digital and consulting services, with no physical goods shipped.",
           },
         ],
       },
@@ -103,17 +103,17 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Precios e impuestos", en: "Prices and taxes" },
         paragraphs: [
           {
-            es: "Los precios aparecen en pesos mexicanos (MXN) como importes netos. Al momento del pago se añade el Impuesto al Valor Agregado (IVA) del 16%. El comprobante fiscal (CFDI) se genera con los datos que proporcione el cliente.",
-            en: "Prices are shown in Mexican pesos (MXN) as net amounts. The 16% Value Added Tax (VAT) is added during checkout. The tax receipt (CFDI) is generated with the details provided by the customer.",
+            es: "Los importes se expresan en pesos mexicanos (MXN) antes de impuestos. Al pagar se suma el Impuesto al Valor Agregado (IVA) del 16%. El CFDI se emite con la información que nos facilite el cliente.",
+            en: "Amounts are given in Mexican pesos (MXN) before tax. The 16% Value Added Tax (VAT) is added at payment. The CFDI is issued with the information the customer provides.",
           },
         ],
       },
       {
-        heading: { es: "Proceso de compra y pago", en: "Purchase and payment process" },
+        heading: { es: "Compra y cobro", en: "Ordering and payment" },
         paragraphs: [
           {
-            es: "Los pagos se gestionan a través de una pasarela segura. El contrato se confirma cuando se recibe el pago correspondiente. Tecnovaris puede cancelar pedidos que muestren señales de fraude o datos incorrectos.",
-            en: "Payments are handled through a secure gateway. The contract is confirmed once the corresponding payment is received. Tecnovaris may cancel orders that show signs of fraud or incorrect information.",
+            es: "El cobro se realiza mediante una pasarela protegida. La contratación queda firme una vez que se acredita el pago. Nos reservamos la posibilidad de anular pedidos con indicios de fraude o información errónea.",
+            en: "Charges are handled through a protected gateway. The agreement becomes firm once payment is confirmed. We may cancel orders that show signs of fraud or wrong information.",
           },
         ],
       },
@@ -121,8 +121,8 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Entrega del servicio", en: "Service delivery" },
         paragraphs: [
           {
-            es: "Una vez confirmado el pago, Tecnovaris contactará al cliente para comenzar la implementación y acordar los plazos de entrega indicados en cada servicio.",
-            en: "Once payment is confirmed, Tecnovaris will contact the customer to start implementation and agree on delivery times for the deliverables listed in each service.",
+            es: "Confirmado el cobro, nos pondremos en contacto con el cliente para iniciar la puesta en marcha y fijar los plazos previstos en cada servicio.",
+            en: "Once payment is confirmed, we will contact the customer to begin setup and agree on the delivery times set out in each service.",
           },
         ],
       },
@@ -130,8 +130,8 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Obligaciones del cliente", en: "Customer obligations" },
         paragraphs: [
           {
-            es: "El cliente debe facilitar la información y los accesos necesarios para ejecutar el servicio correctamente. Tecnovaris no responde por retrasos causados por información faltante.",
-            en: "The customer must provide the information and access needed to deliver the service properly. Tecnovaris is not liable for delays caused by missing information.",
+            es: "Corresponde al cliente aportar la información y los accesos que requiera la ejecución. No respondemos por demoras originadas en datos omitidos.",
+            en: "The customer must supply the information and access the work requires. We are not responsible for delays caused by missing data.",
           },
         ],
       },
@@ -139,8 +139,8 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Propiedad intelectual", en: "Intellectual property" },
         paragraphs: [
           {
-            es: "Las configuraciones, flujos y documentos entregados se licencian al cliente para su uso. La metodología y las herramientas propias de Tecnovaris siguen siendo su propiedad intelectual.",
-            en: "Configurations, workflows and documents delivered are licensed to the customer for use. Tecnovaris' methodology and proprietary tools remain its intellectual property.",
+            es: "Lo que se entrega —configuraciones, flujos y documentos— se licencia al cliente para usarlo. La metodología y las herramientas de Tecnovaris continúan bajo nuestra titularidad intelectual.",
+            en: "What we hand over —configurations, workflows and documents— is licensed to the customer for use. Tecnovaris' methodology and tools remain our intellectual property.",
           },
         ],
       },
@@ -148,8 +148,8 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Limitación de responsabilidad", en: "Limitation of liability" },
         paragraphs: [
           {
-            es: "Tecnovaris no se hace responsable de daños indirectos relacionados con el uso de los sistemas entregados una vez que el cliente los ha recibido y los opera.",
-            en: "Tecnovaris is not liable for indirect damages related to the use of delivered systems once the customer has received and is operating them.",
+            es: "Una vez que el cliente recibe y opera los sistemas, Tecnovaris no responde por perjuicios indirectos derivados de su uso.",
+            en: "Once the customer has received and is operating the systems, Tecnovaris is not liable for indirect damage arising from their use.",
           },
         ],
       },
@@ -157,15 +157,15 @@ export const legalDocs: LegalDoc[] = [
         heading: { es: "Reembolsos", en: "Refunds" },
         paragraphs: [
           {
-            es: "La Política de Reembolsos publicada en este sitio establece las condiciones para cancelaciones y devoluciones.",
-            en: "The Refund Policy published on this site sets the conditions for cancellations and refunds.",
+            es: "Las reglas de cancelación y devolución se rigen por la Política de Reembolsos disponible en este sitio.",
+            en: "Cancellation and refund rules are governed by the Refund Policy available on this site.",
           },
         ],
       },
       {
         heading: { es: "Contacto", en: "Contact" },
         paragraphs: [
-          { es: "Consulta sobre estos términos: hello@tecnovaris.com.mx · +52 55 1234 5678.", en: "Questions about these terms: hello@tecnovaris.com.mx · +52 55 1234 5678." },
+          { es: "Dudas sobre este documento: hello@tecnovaris.com.mx · +52 55 1234 5678.", en: "Questions about this document: hello@tecnovaris.com.mx · +52 55 1234 5678." },
         ],
       },
     ],
@@ -174,51 +174,51 @@ export const legalDocs: LegalDoc[] = [
     slug: "politica-de-reembolsos",
     title: { es: "Política de Reembolsos", en: "Refund Policy" },
     updated: {
-      es: "Actualizado el 29/06/2026. Este texto es orientativo; el comercio confirmará la información definitiva.",
-      en: "Updated on 29/06/2026. This text is a draft; the store will confirm the final details.",
+      es: "Revisado el 29/06/2026. Este borrador es orientativo; la tienda confirmará los datos finales.",
+      en: "Reviewed on 29/06/2026. This draft is a guide; the store will confirm the final details.",
     },
     sections: [
       {
-        heading: { es: "Naturaleza de los servicios", en: "Nature of services" },
+        heading: { es: "Tipo de servicios", en: "Kind of services" },
         paragraphs: [
           {
-            es: "Ofrecemos consultoría e implementación de automatizaciones personalizadas. Como el trabajo se adapta a cada cliente, las devoluciones dependen del avance del proyecto cuando se solicitan.",
-            en: "We provide consulting and implementation of automations tailored to each client. Because the work is custom, refunds depend on project progress when the request is made.",
+            es: "Nuestro trabajo combina consultoría y puesta en marcha de soluciones a medida. Al ser un encargo personalizado, la devolución se calcula según cuánto haya avanzado el proyecto al momento de pedirla.",
+            en: "Our work combines consulting and rollout of tailored solutions. Because each project is custom, the refund is calculated according to how far work has progressed when you ask for it.",
           },
         ],
       },
       {
-        heading: { es: "Cancelación antes del inicio", en: "Cancellation before start" },
+        heading: { es: "Cancelación previa al arranque", en: "Cancelling before kickoff" },
         paragraphs: [
           {
-            es: "Si cancela antes de que comencemos la implementación, devolvemos el 100% del importe pagado.",
-            en: "If you cancel before implementation work starts, we refund 100% of the amount paid.",
+            es: "La cancelación antes de iniciar cualquier trabajo de implementación conlleva la devolución del 100% de lo pagado.",
+            en: "Cancelling before any implementation work starts entitles you to a refund of 100% of the amount paid.",
           },
         ],
       },
       {
-        heading: { es: "Cancelación con trabajo en curso", en: "Cancellation with work in progress" },
+        heading: { es: "Cancelación con proyecto en marcha", en: "Cancelling mid-project" },
         bullets: [
-          { es: "Avance de hasta 25%: devolución del 75%.", en: "Progress up to 25%: a 75% refund." },
-          { es: "Avance entre 25% y 50%: devolución del 50%.", en: "Progress between 25% and 50%: a 50% refund." },
-          { es: "Avance superior al 50%: no hay devolución, pues el entregable está en su etapa final de producción.", en: "Progress over 50%: no refund is issued, as the deliverable is in its final production stage." },
+          { es: "Hasta un 25% ejecutado: se devuelve el 75%.", en: "Up to 25% completed: 75% is returned." },
+          { es: "Entre 25% y 50% avanzado: se devuelve el 50%.", en: "Between 25% and 50% done: 50% is returned." },
+          { es: "Por encima del 50%: no procede devolución, al encontrarse el entregable en su fase final de elaboración.", en: "Above 50%: no refund, as the deliverable is in its final production stage." },
         ],
       },
       {
         heading: { es: "Servicios entregados", en: "Delivered services" },
         paragraphs: [
           {
-            es: "El avance se mide según los entregables previstos en el servicio contratado. Una vez entregado y aceptado, no se realizan devoluciones. Si algún entregable no coincide con lo descrito, tiene 7 días naturales para reportarlo y lo corregiremos sin costo.",
-            en: "Progress is measured against the deliverables listed for the contracted service. Once the service is delivered and accepted, no refunds are issued. If a deliverable does not match its description, you have 7 calendar days to report it and we will correct it at no cost.",
+            es: "El porcentaje de ejecución se calcula conforme a los entregables previstos en el servicio. Una vez entregado y aceptado, no hay devoluciones. Si algo no coincide con lo descrito, dispone de 7 días naturales para avisarnos y lo corregimos sin cargo.",
+            en: "Progress is calculated from the deliverables planned for the service. Once delivered and accepted, no refunds are made. If something does not match the description, you have 7 calendar days to let us know and we fix it at no charge.",
           },
         ],
       },
       {
-        heading: { es: "Cómo solicitar un reembolso", en: "How to request a refund" },
+        heading: { es: "Solicitud de devolución", en: "Requesting a refund" },
         paragraphs: [
           {
-            es: "Envíe su solicitud a hello@tecnovaris.com.mx con el número de pedido y el motivo. Respondemos en un plazo máximo de 5 días hábiles. Las devoluciones se hacen por el mismo medio de pago utilizado.",
-            en: "Send your request to hello@tecnovaris.com.mx with the order number and the reason. We respond within 5 business days. Refunds are issued through the same payment method you used.",
+            es: "Remita su petición a hello@tecnovaris.com.mx indicando el folio del pedido y la razón. Contestamos en un máximo de 5 días hábiles. El reembolso se efectúa por la misma vía de pago empleada.",
+            en: "Send your request to hello@tecnovaris.com.mx with the order number and the reason. We reply within 5 business days. The refund is made through the same payment method you used.",
           },
         ],
       },

@@ -23,7 +23,7 @@ export default function HomePage() {
       <section className="hero hero--photo">
         <div className="hero__media">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/hero.jpg" alt="Equipo trabajando en procesos automatizados" fetchPriority="high" decoding="async" />
+          <img src="/hero.jpg" alt="Grupo trabajando con sistemas automáticos" fetchPriority="high" decoding="async" />
           <div className="hero__scrim" />
         </div>
         <div className="wrap hero__inner">
@@ -84,7 +84,7 @@ export default function HomePage() {
             <div className="split__media">
               <div className="ph">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/data.jpg" alt="Pantalla con métricas de operación" loading="lazy" decoding="async" />
+                <img src="/data.jpg" alt="Pantalla con indicadores de la operación" loading="lazy" decoding="async" />
               </div>
               <div className="split__chip">
                 <span className="ic"><Icon name="chart" size={20} /></span>
@@ -124,7 +124,7 @@ export default function HomePage() {
             <div className="split__media">
               <div className="ph">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/team.jpg" alt="Equipo revisando flujos de trabajo" loading="lazy" decoding="async" />
+                <img src="/team.jpg" alt="Personal revisando sus flujos de trabajo" loading="lazy" decoding="async" />
               </div>
             </div>
             <div className="split__body">

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Tecnovaris — Enterprise AI Automation",
-    "description": "AI-driven infrastructure that organizes incoming requests, links your tools and manages internal workflows. Each service comes with complete documentation and is ready to use."
+    "description": "We use AI to sort incoming requests, connect your tools and keep internal tasks in step. Every service arrives with documentation and ready to run."
   },
   "nav": {
     "home": "Home",
@@ -34,16 +34,16 @@
     "allRights": "All rights reserved"
   },
   "hero": {
-    "eyebrow": "AI for business operations",
-    "title": "Your operation runs by itself, step by step.",
-    "lead": "We create systems that organize every request, link your platforms and manage internal workflows. Your business can respond and move forward without relying on manual work.",
-    "ctaCatalog": "Explore the service catalog",
+    "eyebrow": "AI working behind your operations",
+    "title": "Let the business move on its own, with every step in place.",
+    "lead": "We make sure messages get sorted, your platforms work together and internal tasks keep moving. Your team can focus on responding and deciding instead of repeating manual steps.",
+    "ctaCatalog": "Browse the available services",
     "ctaProcess": "How it works",
     "assure1": "Documented deliverables",
     "assure2": "No lock-in",
     "assure3": "Secure payments",
     "diagramTitle": "operating-flow.tvc",
-    "diagramCaption": "Input, logic and output all run through one system."
+    "diagramCaption": "One system takes care of receiving, deciding and replying."
   },
   "assure": {
     "secure": "Secure payments",
@@ -53,52 +53,52 @@
   },
   "capabilities": {
     "eyebrow": "What we automate",
-    "title": "Functions built to work together",
-    "lead": "Every service covers a specific part of your workflow. Begin with one and add the others as your company expands.",
+    "title": "Tools that join forces to get things done",
+    "lead": "Each solution handles a specific need in your routine. Start with one and add the others whenever you need them.",
     "items": [
-      { "title": "Automatic replies", "description": "Rules and keywords handle recurring messages right away, without anyone stepping in." },
-      { "title": "Request classification", "description": "Your team receives messages already grouped by type and urgency." },
-      { "title": "Tool integration", "description": "Your CRM, email and forms rely on shared, current data with no repeated records." },
-      { "title": "Lead capture & filtering", "description": "Only leads with genuine buying potential are passed to sales." },
-      { "title": "Operational reminders", "description": "Automated alerts prevent oversights and keep every task on schedule." },
-      { "title": "Process orchestration", "description": "Internal workflows run automatically in a coordinated, orderly sequence." }
+      { "title": "Automatic replies", "description": "The questions you get most often get answered straight away through simple rules, with no one typing a reply." },
+      { "title": "Request classification", "description": "Your team gets messages already separated by topic and urgency, so no one has to sort them out." },
+      { "title": "Tool integration", "description": "Your CRM, email and forms draw on one shared, up-to-date dataset instead of repeating records." },
+      { "title": "Lead capture and screening", "description": "Only contacts with a real chance of doing business make it to your sales team." },
+      { "title": "Operational reminders", "description": "Scheduled reminders flag pending work on time and stop tasks from being forgotten." },
+      { "title": "Process orchestration", "description": "Workflows move ahead on their own, in sequence and without friction between teams." }
     ]
   },
   "data": {
-    "eyebrow": "Data that moves without manual entry",
-    "title": "Your tools, working from the same playbook",
-    "lead": "We bring CRM, email, forms and channels into one flow. Information refreshes everywhere without anyone entering it twice.",
+    "eyebrow": "Data that updates without anyone's help",
+    "title": "Your tools, all working from the same data",
+    "lead": "CRM, email, forms and channels become part of one flow. When a piece of information changes, every system reflects it without anyone typing it twice.",
     "chipTitle": "No duplicates",
-    "chipText": "Data kept in sync across platforms",
-    "list1": "We connect 2 to 4 platforms in each project",
-    "list2": "Field mapping plus automated data movement",
-    "list3": "An integration architecture document is included"
+    "chipText": "Records kept in step across platforms",
+    "list1": "Each project connects 2 to 4 platforms",
+    "list2": "Field mapping and automatic transfer of data",
+    "list3": "The integration architecture document is provided"
   },
   "process": {
     "eyebrow": "How it works",
-    "title": "Four stages from request to running operation",
-    "lead": "Hover over or tap any stage to see what the system does at that point.",
+    "title": "Four phases that take a message all the way to action",
+    "lead": "Move your cursor over a phase or tap it to find out what the system does there.",
     "steps": [
-      { "title": "Capture", "description": "All your channels feed into one place where the system collects every request." },
-      { "title": "Classification", "description": "Automatic rules label each entry as sales, support or urgent and set its priority." },
-      { "title": "Orchestration", "description": "The logic picks the response or workflow and then carries out the right action." },
-      { "title": "Operation", "description": "Tasks get completed, systems stay aligned and the outcome is recorded." }
+      { "title": "Capture", "description": "Messages from all your channels arrive in a single place to be collected by the system." },
+      { "title": "Classification", "description": "Each entry gets a label and an attention order based on rules: sales, support or urgent." },
+      { "title": "Orchestration", "description": "Based on what it detects, the system chooses the next step and carries out the action needed." },
+      { "title": "Operation", "description": "Actions get done, platforms sync up and a record of the result is kept." }
     ]
   },
   "team": {
     "eyebrow": "Less manual work",
-    "title": "Your team makes the call; the system carries it out",
-    "lead": "Reminders, follow-ups and internal workflows move ahead on their own. Your team stops chasing tasks and spends its time on decisions that need human judgment.",
-    "list1": "Alerts and routine tasks that prevent oversights",
-    "list2": "Replies shaped by how customers behave",
-    "list3": "An operations manual and control panel are included"
+    "title": "Your people set the direction; the system does the work",
+    "lead": "Reminders, follow-ups and internal tasks keep moving automatically. Your staff is freed from chasing pending items and can focus on decisions that need a human eye.",
+    "list1": "Alerts and tasks that repeat so nothing gets missed",
+    "list2": "Replies that adapt to how customers act",
+    "list3": "An operations guide and a control panel are included"
   },
   "reco": {
-    "eyebrow": "Discover where to begin",
-    "title": "What should you automate first?",
-    "lead": "Tell us how complex your operation is and we'll suggest the right service. You set the scope, with no obligation.",
-    "bullet1": "Starting with a simple auto-reply",
-    "bullet2": "All the way to a full operations hub",
+    "eyebrow": "Find your first step",
+    "title": "Which part should you automate first?",
+    "lead": "Tell us how complex your operation is and we'll suggest a fitting option. You decide how far it goes, with no obligation.",
+    "bullet1": "Starting from a simple automated reply",
+    "bullet2": "All the way to a complete, centralized operation",
     "level": "Operation level",
     "basic": "Basic",
     "enterprise": "Enterprise",
@@ -108,48 +108,48 @@
   },
   "catalog": {
     "eyebrow": "Service catalog",
-    "title": "Eleven tiers, one consistent delivery standard",
-    "lead": "Prices are net in MXN; 16% VAT gets added during checkout."
+    "title": "Eleven options, the same delivery standard every time",
+    "lead": "Amounts are shown net in MXN; the 16% VAT is added when you check out."
   },
   "trust": {
     "eyebrow": "Why Tecnovaris",
-    "title": "What backs up every delivery",
-    "stat1": "Services with clear scope and defined deliverables",
-    "stat2": "Platforms connected in each integration project",
-    "stat3": "Every system comes with technical documentation",
+    "title": "What gives us grounds for each delivery",
+    "stat1": "Every service has a clear scope and defined deliverables",
+    "stat2": "Platforms connected within each project",
+    "stat3": "Technical documentation comes with every system",
     "a1title": "Secure payment",
-    "a1": "Visa and Mastercard transactions are processed securely.",
+    "a1": "Payments with Visa and Mastercard go through a protected gateway.",
     "a2title": "Clear deliverables",
-    "a2": "Each service spells out what you'll receive before you purchase.",
+    "a2": "Each listing states what you'll receive before you order, with no surprises.",
     "a3title": "Refund policy",
-    "a3": "Our cancellation and refund terms are published openly."
+    "a3": "The terms for cancelling and getting your money back are published."
   },
   "cta": {
-    "title": "Begin with whatever is holding you back right now",
-    "lead": "Pick a service from the catalog and receive it documented and ready to use. Later, you can connect it with the rest.",
-    "catalog": "Explore the service catalog",
-    "talk": "Talk to a specialist"
+    "title": "Start where your operation gets stuck the most",
+    "lead": "Choose a solution from the catalog and receive it documented and ready to run. Later you can link it with the others.",
+    "catalog": "Browse the available services",
+    "talk": "Speak with our team"
   },
   "quoteBanner": {
-    "strong": "Received a quote from our team?",
-    "text": "If we've sent you a proposal with an ID and amount, you can pay online without contacting us again.",
+    "strong": "Have a quote from our team?",
+    "text": "If we already sent you a proposal with its ID and amount, you can settle it online without writing to us again.",
     "button": "Pay quote"
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Let us know which process you want automated",
-    "lead": "Send us a message and a specialist will get back to you within one business day with a tailored recommendation.",
+    "title": "Tell us which repetitive job you'd like to hand over",
+    "lead": "Send us a note and a specialist will answer within one working day with a concrete proposal.",
     "name": "Name",
     "email": "Email",
     "message": "Message",
     "send": "Send message",
-    "placeholder": "Which repetitive task would you like to automate?",
+    "placeholder": "Which process would you like to hand over?",
     "sending": "Sending...",
-    "success": "Message sent! Expect a reply within one business day.",
-    "error": "Your message couldn't be sent. Please try once more."
+    "success": "Message sent! You'll hear from us within one working day.",
+    "error": "Your message didn't go through; please send it again."
   },
   "footer": {
-    "description": "AI automation systems that organize requests, connect platforms and coordinate internal workflows. Every service is delivered with documentation and ready to run.",
+    "description": "We use AI to automate message handling, tool connections and the order of internal tasks. Each delivery includes documentation and is ready to run.",
     "services": "Services",
     "legal": "Legal",
     "contact": "Contact",
@@ -160,12 +160,12 @@
     "privacy": "Privacy Notice",
     "terms": "Terms & Conditions",
     "refund": "Refund Policy",
-    "rights": "© 2026 Tecnovaris — AI automation for business. Prices in MXN, VAT not included.",
+    "rights": "© 2026 Tecnovaris — AI automation for businesses. Prices in MXN, VAT not included.",
     "secure": "Secure payments"
   },
   "shop": {
     "title": "Service catalog",
-    "lead": "Ten tiers plus a custom option. Net prices in MXN, with 16% VAT added at checkout.",
+    "lead": "Ten options plus a tailor-made one. Net amounts in MXN; 16% VAT is added at payment.",
     "showing": "Showing {count} results",
     "sortLabel": "Sort by",
     "sortDefault": "Default sorting",
@@ -180,7 +180,7 @@
     "related": "Related products",
     "category": "Business automation",
     "addToCart": "Add to cart",
-    "customNote": "You choose the amount (must be above 1.00 MXN).",
+    "customNote": "You enter the amount yourself (above 1.00 MXN).",
     "customCta": "Configure service",
     "qty": "quantity",
     "descriptionTab": "Description"
@@ -202,7 +202,7 @@
   },
   "checkout": {
     "title": "Checkout",
-    "lead": "Enter your details and complete a secure card payment through Etomin.",
+    "lead": "Fill in the requested information and complete a protected card payment via Etomin.",
     "contactTitle": "Contact details",
     "billingTitle": "Billing details",
     "paymentTitle": "Card payment",
@@ -228,44 +228,44 @@
     "cvv": "CVV",
     "pay": "Pay {amount} MXN",
     "processing": "Processing payment...",
-    "terms": "Payment means you accept our Terms & Conditions and Refund Policy.",
-    "secureNote": "Card details are handled on the server only and are never stored.",
-    "notConfigured": "The payment gateway isn't set up yet. You can email us at hello@tecnovaris.com.mx in the meantime; checkout will be available soon.",
+    "terms": "By completing the payment you accept our Terms & Conditions and Refund Policy.",
+    "secureNote": "The server handles your card at the moment of charge; we don't keep those details.",
+    "notConfigured": "The gateway isn't enabled yet. You can email us at hello@tecnovaris.com.mx in the meantime; payment will be available shortly.",
     "successTitle": "Payment approved!",
-    "successLead": "Your purchase is confirmed and the receipt has been emailed to you.",
-    "failedTitle": "The payment could not be completed",
+    "successLead": "The order is confirmed and the receipt will arrive in your inbox.",
+    "failedTitle": "The payment couldn't be finished",
     "tryAgain": "Try again",
     "backShop": "Back to shop",
     "orderId": "Order",
     "reference": "Reference",
-    "declined": "Double-check your card details and try again.",
-    "missingFields": "Fill in every required field.",
-    "invalidData": "Check the following: a valid name and email, a phone number of at least 7 digits if provided, a 16-digit card with a valid MM/YY expiry, a 3- or 4-digit CVV and a postal code of no more than 5 digits.",
-    "invalidAmount": "The order amount is invalid."
+    "declined": "Check the card information and submit the payment again.",
+    "missingFields": "Complete the mandatory fields.",
+    "invalidData": "Check each detail: correct name and email, a phone number of at least 7 digits if provided, a 16-digit card with a valid MM/YY expiry, a 3- or 4-digit CVV and a postal code of up to 5 digits.",
+    "invalidAmount": "The amount of the order is invalid."
   },
   "quote": {
     "eyebrow": "Payment",
     "title": "Settle your quote",
-    "lead": "If we've already prepared a proposal for you, enter its ID and agreed amount to pay online securely.",
-    "step1": "Type in the quote ID we emailed you.",
-    "step2": "Enter the agreed amount exactly as shown in the proposal.",
-    "step3": "Proceed to the secure payment page and get your receipt right away.",
+    "lead": "If we've already worked on a proposal with you, enter its ID and agreed amount to pay online safely.",
+    "step1": "Copy the ID shown in the quote we sent by email.",
+    "step2": "Enter the agreed amount exactly as it appears in the proposal.",
+    "step3": "Move on to the protected checkout and have your receipt right away.",
     "name": "Name",
     "email": "Email",
     "quoteId": "Quote ID",
     "amount": "Amount to pay (MXN)",
-    "note": "The amount you enter excludes VAT; the applicable 16% is added when payment is processed.",
+    "note": "The amount you enter is net; the applicable 16% VAT is added at payment.",
     "submit": "Continue to payment",
-    "error": "Fill in every field.",
-    "invalidData": "Check your name (at least 2 characters), email, quote ID and amount (between 1.00 and 9,999,999.99 MXN, up to 2 decimals)."
+    "error": "Complete the information.",
+    "invalidData": "Check your name (at least 2 characters), email, proposal ID and amount (from 1.00 to 9,999,999.99 MXN, up to 2 decimals)."
   },
   "success": {
     "title": "Thank you for your purchase",
-    "lead": "Your order has been recorded. You'll receive the documentation and receipt by email.",
+    "lead": "We've recorded your purchase. The documents and receipt will reach your inbox.",
     "back": "Back to home"
   },
   "legal": {
-    "updated": "Updated on 29/06/2026. This text is a draft; the store will confirm the final details.",
+    "updated": "Reviewed on 29/06/2026. This draft is a guide; the store will confirm the final details.",
     "privacyTitle": "Privacy Notice",
     "termsTitle": "Terms & Conditions",
     "refundTitle": "Refund Policy"
@@ -274,12 +274,12 @@
     "hello": "Hello",
     "contactClientSubject": "Message received — Tecnovaris",
     "contactClientTitle": "Message received",
-    "contactClientBody": "Your message is in. Expect a reply from a specialist within one business day.",
+    "contactClientBody": "Your message reached us. A specialist will reply within one working day.",
     "contactAdminSubject": "[FWD] New contact message — Tecnovaris",
     "contactAdminTitle": "New contact message",
     "purchaseClientSubject": "Purchase confirmed — Tecnovaris",
     "purchaseClientTitle": "Purchase confirmed!",
-    "purchaseClientBody": "Your order was processed successfully. Thank you for choosing Tecnovaris.",
+    "purchaseClientBody": "Your purchase was handled successfully. Thank you for choosing Tecnovaris.",
     "purchaseAdminSubject": "[FWD] New purchase — Tecnovaris",
     "purchaseAdminTitle": "New purchase recorded",
     "name": "Name",

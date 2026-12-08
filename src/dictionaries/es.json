@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Tecnovaris — Automatización Empresarial con IA",
-    "description": "Sistemas de automatización con IA que ordenan solicitudes, conectan plataformas y gestionan flujos internos. Cada servicio incluye su documentación y está listo para utilizarse."
+    "description": "Usamos IA para organizar las solicitudes entrantes, unir tus herramientas y coordinar los trabajos internos. Cada paquete se entrega con documentación y listo para poner en marcha."
   },
   "nav": {
     "home": "Inicio",
@@ -34,16 +34,16 @@
     "allRights": "Todos los derechos reservados"
   },
   "hero": {
-    "eyebrow": "IA aplicada a procesos de negocio",
-    "title": "Tu operación avanza por sí sola, paso a paso.",
-    "lead": "Construimos sistemas que ordenan cada solicitud, enlazan tus plataformas y gestionan los flujos internos. Así, tu empresa atiende y avanza sin tener que ejecutar todo a mano.",
-    "ctaCatalog": "Explorar el catálogo de servicios",
+    "eyebrow": "IA al servicio de tus operaciones",
+    "title": "Deja que el negocio avance por su cuenta, sin perder el orden.",
+    "lead": "Nos encargamos de que los mensajes se organicen, las plataformas trabajen juntas y los procesos internos sigan su curso. Tu equipo puede dedicarse a atender y decidir, no a repetir tareas.",
+    "ctaCatalog": "Consultar los servicios ofrecidos",
     "ctaProcess": "Cómo opera",
     "assure1": "Entregables documentados",
     "assure2": "Sin permanencia",
     "assure3": "Pagos protegidos",
     "diagramTitle": "flujo-operativo.tvc",
-    "diagramCaption": "Entrada, lógica y salida bajo un mismo sistema."
+    "diagramCaption": "Un mismo sistema se encarga de recibir, decidir y responder."
   },
   "assure": {
     "secure": "Pagos protegidos",
@@ -53,52 +53,52 @@
   },
   "capabilities": {
     "eyebrow": "Procesos que automatizamos",
-    "title": "Funciones que se complementan entre sí",
-    "lead": "Cada servicio cubre una etapa específica del proceso. Puedes empezar con uno solo y sumar los demás conforme tu empresa se expande.",
+    "title": "Herramientas que se unen para trabajar juntas",
+    "lead": "Cada solución atiende una necesidad concreta de tu rutina. Puedes contratar una primero e ir añadiendo las demás cuando lo necesites.",
     "items": [
-      { "title": "Respuesta automática", "description": "Reglas y palabras clave contestan los mensajes frecuentes al instante, sin que nadie intervenga." },
-      { "title": "Clasificación de solicitudes", "description": "Antes de llegar a tu equipo, cada mensaje se clasifica por tipo y nivel de urgencia." },
-      { "title": "Integración entre herramientas", "description": "Tu CRM, correo y formularios trabajan con datos comunes, al día y sin repeticiones." },
-      { "title": "Captura y filtrado de leads", "description": "El filtro deja pasar únicamente los contactos con posibilidades reales de compra hacia ventas." },
-      { "title": "Recordatorios operativos", "description": "Avisos automáticos que previenen omisiones y mantienen cada tarea en su plazo." },
-      { "title": "Orquestación de procesos", "description": "Los procesos internos se desarrollan automáticamente, coordinados y en secuencia." }
+      { "title": "Respuesta automática", "description": "Las preguntas que se repiten encuentran respuesta de inmediato gracias a reglas sencillas, sin que nadie escriba." },
+      { "title": "Clasificación de solicitudes", "description": "Tu equipo recibe los mensajes ya separados por asunto y prioridad, sin tener que ordenarlos." },
+      { "title": "Integración entre herramientas", "description": "CRM, correo y formularios comparten una sola base de información actualizada, sin duplicar registros." },
+      { "title": "Captación y filtro de prospectos", "description": "Solo los contactos con intención real de negocio llegan a manos del equipo comercial." },
+      { "title": "Recordatorios operativos", "description": "Las alertas programadas recuerdan los pendientes a tiempo y evitan que se omitan." },
+      { "title": "Orquestación de procesos", "description": "Los flujos de trabajo avanzan solos, en orden y sin choques entre áreas." }
     ]
   },
   "data": {
-    "eyebrow": "Datos que circulan sin intervención",
-    "title": "Tus plataformas, conectadas con un mismo criterio",
-    "lead": "Unimos CRM, correo, formularios y canales en un flujo único. La información se refresca en cada sistema sin tener que capturarla dos veces.",
+    "eyebrow": "Información que se mueve por su cuenta",
+    "title": "Tus herramientas, trabajando con la misma información",
+    "lead": "CRM, correo, formularios y canales quedan integrados en una sola dinámica. Cuando un dato cambia, se refleja en todas partes sin necesidad de volver a escribirlo.",
     "chipTitle": "Sin duplicidad",
-    "chipText": "Información sincronizada en cada sistema",
-    "list1": "Conectamos entre 2 y 4 plataformas por proyecto",
-    "list2": "Campos mapeados y datos que fluyen automáticamente",
-    "list3": "Incluimos el documento de arquitectura de integración"
+    "chipText": "Datos actualizados en todas las plataformas",
+    "list1": "Cada proyecto enlaza de 2 a 4 plataformas",
+    "list2": "Correspondencia de campos y transmisión automática de datos",
+    "list3": "Se entrega el documento con la arquitectura de integración"
   },
   "process": {
     "eyebrow": "Cómo opera",
-    "title": "Cuatro pasos desde la solicitud hasta la operación",
-    "lead": "Desplázate sobre cada etapa o tócala para ver qué hace el sistema en ese momento.",
+    "title": "Cuatro fases que llevan un mensaje hasta la acción final",
+    "lead": "Pasa el cursor por cada fase o tócala para descubrir qué ocurre en esa parte del sistema.",
     "steps": [
-      { "title": "Captura", "description": "Todos tus canales convergen en un único punto donde el sistema recibe cada mensaje." },
-      { "title": "Clasificación", "description": "Reglas automáticas clasifican cada entrada como ventas, soporte o urgente y definen su prioridad." },
-      { "title": "Orquestación", "description": "La lógica selecciona la respuesta o el procedimiento y ejecuta la acción adecuada." },
-      { "title": "Operación", "description": "Las tareas se completan, los sistemas quedan alineados y el resultado queda registrado." }
+      { "title": "Captura", "description": "Los mensajes de todos tus canales llegan a un mismo lugar para ser recogidos por el sistema." },
+      { "title": "Clasificación", "description": "Cada entrada recibe una etiqueta y un orden de atención según reglas: ventas, soporte o urgente." },
+      { "title": "Orquestación", "description": "Según lo detectado, el sistema decide el procedimiento y realiza la acción que toca." },
+      { "title": "Operación", "description": "Las acciones se llevan a cabo, las plataformas se ponen de acuerdo y se guarda constancia de todo." }
     ]
   },
   "team": {
     "eyebrow": "Menos tareas manuales",
-    "title": "Tu equipo decide qué hacer; el sistema lo lleva a cabo",
-    "lead": "Los recordatorios, seguimientos y flujos internos avanzan sin intervención. Tu equipo deja de perseguir pendientes y dedica su tiempo a las decisiones que requieren criterio.",
-    "list1": "Alertas y tareas periódicas que previenen olvidos",
-    "list2": "Respuestas basadas en el comportamiento del cliente",
-    "list3": "Se entregan manual operativo y panel de control"
+    "title": "Tu gente fija el rumbo; el sistema ejecuta el trabajo",
+    "lead": "Avisos, seguimientos y tareas internas siguen su camino automáticamente. Así tu personal se libera de recordatorios y se dedica a lo que necesita criterio humano.",
+    "list1": "Avisos y tareas que se repiten para no perder detalle",
+    "list2": "Respuestas que se ajustan a cómo actúa el cliente",
+    "list3": "Se incluyen el manual operativo y un panel de mando"
   },
   "reco": {
-    "eyebrow": "Localiza desde dónde empezar",
-    "title": "¿Cuál es el mejor primer paso para automatizar?",
-    "lead": "Indica qué tan compleja es tu operación y te sugerimos el servicio adecuado. El alcance lo decides tú, sin compromiso.",
-    "bullet1": "Desde una simple respuesta automática",
-    "bullet2": "Hasta una operación centralizada completa",
+    "eyebrow": "Encuentra tu primer paso",
+    "title": "¿Qué parte conviene automatizar primero?",
+    "lead": "Cuéntanos el nivel de complejidad de tu operación y te proponemos la opción que encaja. Tú marcas el alcance, sin obligación.",
+    "bullet1": "Partiendo de una respuesta automática sencilla",
+    "bullet2": "Llegando hasta una operación completa y centralizada",
     "level": "Nivel de operación",
     "basic": "Básico",
     "enterprise": "Empresarial",
@@ -108,48 +108,48 @@
   },
   "catalog": {
     "eyebrow": "Catálogo de servicios",
-    "title": "Once niveles, una misma forma de entregar",
-    "lead": "Los precios son netos en MXN y el IVA (16%) se añade al momento del pago."
+    "title": "Once escalones y una entrega igual de rigorosa",
+    "lead": "Los importes aparecen en MXN sin impuestos; el IVA (16%) se suma al finalizar la compra."
   },
   "trust": {
     "eyebrow": "Lo que nos respalda",
-    "title": "Razones para confiar en cada entrega",
-    "stat1": "Servicios con alcance y entregables claramente definidos",
-    "stat2": "Plataformas conectadas en cada proyecto de sincronización",
-    "stat3": "Cada sistema incluye su documentación técnica",
+    "title": "Argumentos que sostienen cada proyecto",
+    "stat1": "Cada servicio tiene alcance y entregables precisos",
+    "stat2": "Plataformas que se integran en cada proyecto",
+    "stat3": "La documentación técnica viene con cada sistema",
     "a1title": "Pago protegido",
-    "a1": "Visa y Mastercard se procesan mediante una pasarela segura.",
+    "a1": "Los pagos con Visa y Mastercard pasan por una pasarela protegida.",
     "a2title": "Entregables claros",
-    "a2": "Antes de contratar, cada servicio especifica qué incluye y qué recibirás.",
+    "a2": "Cada ficha indica qué recibes antes de realizar el pedido, sin sorpresas.",
     "a3title": "Política de reembolsos",
-    "a3": "Publicamos con claridad las reglas de cancelación y reembolso."
+    "a3": "Las condiciones para cancelar y recuperar tu dinero están publicadas."
   },
   "cta": {
-    "title": "Comienza con lo que hoy te detiene más",
-    "lead": "Selecciona un servicio del catálogo: lo recibirás documentado y listo para usar. Con el tiempo, podrás conectarlo con los demás.",
-    "catalog": "Explorar el catálogo de servicios",
+    "title": "Empieza por donde tu operación más se atasca",
+    "lead": "Elige una solución del catálogo y recíbela con su documentación y lista para funcionar. Después podrás vincularla con las otras.",
+    "catalog": "Consultar los servicios ofrecidos",
     "talk": "Conversar con un especialista"
   },
   "quoteBanner": {
-    "strong": "¿Ya te enviamos una cotización?",
-    "text": "Con el ID y el monto de la propuesta que te enviamos, puedes pagar en línea sin escribirnos de nuevo.",
+    "strong": "¿Tienes una cotización nuestra?",
+    "text": "Si ya recibiste una propuesta con su ID y monto, puedes liquidarla por internet sin volver a escribirnos.",
     "button": "Pagar cotización"
   },
   "contact": {
     "eyebrow": "Contacto",
-    "title": "Dinos qué proceso quieres automatizar",
-    "lead": "Escríbenos y un especialista te responderá en un día hábil con una recomendación específica.",
+    "title": "Cuéntanos qué tarea repetitiva quieres delegar",
+    "lead": "Mándanos un mensaje y un especialista te contesta en un día laborable con una propuesta concreta.",
     "name": "Nombre",
     "email": "Correo electrónico",
     "message": "Mensaje",
     "send": "Enviar mensaje",
-    "placeholder": "¿Qué tarea repetitiva quieres automatizar?",
+    "placeholder": "¿Qué proceso repetitivo te gustaría delegar?",
     "sending": "Enviando...",
-    "success": "¡Mensaje enviado! Te respondemos en un día laborable.",
-    "error": "No logramos enviar tu mensaje. Vuelve a intentarlo."
+    "success": "¡Mensaje enviado! Recibirás nuestra respuesta en un día hábil.",
+    "error": "Tu mensaje no llegó; prueba a enviarlo de nuevo."
   },
   "footer": {
-    "description": "Sistemas de automatización con IA que ordenan solicitudes, conectan plataformas y coordinan flujos internos. Cada servicio se entrega con documentación y listo para funcionar.",
+    "description": "Automatizamos la gestión de mensajes, la conexión entre herramientas y la secuencia de tareas internas con IA. Cada entrega incluye documentación y está lista para usarse.",
     "services": "Servicios",
     "legal": "Legal",
     "contact": "Contacto",
@@ -160,12 +160,12 @@
     "privacy": "Aviso de Privacidad",
     "terms": "Términos y Condiciones",
     "refund": "Política de Reembolsos",
-    "rights": "© 2026 Tecnovaris — IA para la operación empresarial. Precios en MXN, IVA no incluido.",
+    "rights": "© 2026 Tecnovaris — Automatización con IA para negocios. Precios en MXN, IVA no incluido.",
     "secure": "Pagos protegidos"
   },
   "shop": {
     "title": "Catálogo de servicios",
-    "lead": "Diez niveles más una opción a medida. Montos netos en MXN; el IVA (16%) se suma al momento de pagar.",
+    "lead": "Diez opciones y una alternativa a medida. Importes netos en MXN; el IVA (16%) se añade al pagar.",
     "showing": "Mostrando {count} resultados",
     "sortLabel": "Ordenar por",
     "sortDefault": "Orden predeterminado",
@@ -180,7 +180,7 @@
     "related": "Productos relacionados",
     "category": "Automatización empresarial",
     "addToCart": "Añadir al carrito",
-    "customNote": "Tú estableces el monto (debe superar 1.00 MXN).",
+    "customNote": "Indica tú el importe (mayor a 1.00 MXN).",
     "customCta": "Configurar servicio",
     "qty": "cantidad",
     "descriptionTab": "Descripción"
@@ -202,7 +202,7 @@
   },
   "checkout": {
     "title": "Finalizar compra",
-    "lead": "Llena tus datos y paga con tarjeta de manera segura mediante Etomin.",
+    "lead": "Completa la información solicitada y realiza el pago con tarjeta de forma protegida a través de Etomin.",
     "contactTitle": "Datos de contacto",
     "billingTitle": "Datos de facturación",
     "paymentTitle": "Pago con tarjeta",
@@ -228,44 +228,44 @@
     "cvv": "CVV",
     "pay": "Pagar {amount} MXN",
     "processing": "Procesando pago...",
-    "terms": "Al realizar el pago aceptas nuestros Términos y Condiciones y la Política de Reembolsos.",
-    "secureNote": "Tu tarjeta se procesa solo en el servidor; no guardamos sus datos.",
-    "notConfigured": "La pasarela de pago todavía no está lista. Mientras tanto puedes escribirnos a hello@tecnovaris.com.mx; muy pronto podrás finalizar la compra.",
+    "terms": "Al efectuar el pago aceptas los Términos y Condiciones y la Política de Reembolsos vigentes.",
+    "secureNote": "El servidor gestiona tu tarjeta al momento del cobro; no conservamos esos datos.",
+    "notConfigured": "La pasarela aún no se ha habilitado. Puedes escribirnos a hello@tecnovaris.com.mx mientras tanto; en breve estará disponible el pago.",
     "successTitle": "¡Pago aprobado!",
-    "successLead": "Tu compra ya está confirmada y el comprobante llegará a tu correo.",
-    "failedTitle": "No pudimos completar el cobro",
+    "successLead": "El pedido quedó confirmado y recibirás el comprobante por correo.",
+    "failedTitle": "El pago no se pudo finalizar",
     "tryAgain": "Intentar de nuevo",
     "backShop": "Volver a la tienda",
     "orderId": "Folio",
     "reference": "Referencia",
-    "declined": "Verifica los datos de tu tarjeta y vuelve a intentarlo.",
-    "missingFields": "Llena todos los campos requeridos.",
-    "invalidData": "Verifica lo siguiente: nombre y correo válidos; teléfono de al menos 7 dígitos si lo indicas; tarjeta de 16 dígitos con fecha MM/AA vigente; CVV de 3 o 4 dígitos y código postal de hasta 5 dígitos.",
-    "invalidAmount": "El importe del pedido no es válido."
+    "declined": "Comprueba los datos de la tarjeta y vuelve a enviar el pago.",
+    "missingFields": "Completa los campos obligatorios.",
+    "invalidData": "Revisa cada dato: nombre y correo correctos, teléfono de 7 dígitos como mínimo (si lo incluyes), tarjeta de 16 dígitos con vencimiento MM/AA válido, CVV de 3 o 4 dígitos y código postal de hasta 5 dígitos.",
+    "invalidAmount": "El monto de la orden no es válido."
   },
   "quote": {
     "eyebrow": "Pago",
     "title": "Liquida tu cotización",
-    "lead": "Cuando ya hayamos preparado una propuesta contigo, ingresa su ID y el monto pactado para pagar en línea con seguridad.",
-    "step1": "Ingresa el ID de la cotización que te enviamos por correo.",
-    "step2": "Escribe el monto pactado exactamente como figura en la propuesta.",
-    "step3": "Pasa al pago seguro y obtén tu comprobante al instante.",
+    "lead": "Si ya trabajamos en una propuesta contigo, introduce el ID y el importe acordado para pagar por internet de forma segura.",
+    "step1": "Copia el ID que aparece en la cotización enviada por correo.",
+    "step2": "Indica el importe acordado tal cual aparece en la propuesta.",
+    "step3": "Sigue al cobro protegido y tendrás el comprobante al momento.",
     "name": "Nombre",
     "email": "Correo",
     "quoteId": "ID de Cotización",
     "amount": "Monto a pagar (MXN)",
-    "note": "El monto que ingreses no incluye IVA; el 16% correspondiente se añade al procesar el pago.",
+    "note": "El importe que indiques es neto; al cobrar se suma el IVA del 16% que corresponda.",
     "submit": "Continuar al pago",
-    "error": "Llena todos los datos.",
-    "invalidData": "Verifica el nombre (mínimo 2 caracteres), el correo, el ID de cotización y el monto (entre 1.00 y 9,999,999.99 MXN, con hasta 2 decimales)."
+    "error": "Completa la información.",
+    "invalidData": "Comprueba el nombre (al menos 2 caracteres), el correo, el ID de la propuesta y el importe (de 1.00 a 9,999,999.99 MXN, máximo 2 decimales)."
   },
   "success": {
     "title": "Gracias por tu compra",
-    "lead": "Tu pedido quedó registrado. La documentación y el comprobante llegarán a tu correo.",
+    "lead": "Ya registramos tu compra. Recibirás los documentos y el comprobante en tu correo.",
     "back": "Volver al inicio"
   },
   "legal": {
-    "updated": "Actualizado el 29/06/2026. Este texto es orientativo; el comercio confirmará la información definitiva.",
+    "updated": "Revisado el 29/06/2026. Este borrador es orientativo; la tienda confirmará los datos finales.",
     "privacyTitle": "Aviso de Privacidad",
     "termsTitle": "Términos y Condiciones",
     "refundTitle": "Política de Reembolsos"
@@ -274,12 +274,12 @@
     "hello": "Hola",
     "contactClientSubject": "Mensaje recibido — Tecnovaris",
     "contactClientTitle": "Mensaje recibido",
-    "contactClientBody": "Recibimos tu mensaje. Un especialista te contestará en un día hábil.",
+    "contactClientBody": "Tu mensaje llegó correctamente. Un especialista te responderá en un día laborable.",
     "contactAdminSubject": "[FWD] Nuevo mensaje de contacto — Tecnovaris",
     "contactAdminTitle": "Nuevo mensaje de contacto",
     "purchaseClientSubject": "Compra confirmada — Tecnovaris",
     "purchaseClientTitle": "¡Compra confirmada!",
-    "purchaseClientBody": "Tu pedido se procesó sin problemas. Gracias por confiar en Tecnovaris.",
+    "purchaseClientBody": "Tu compra se gestionó correctamente. Gracias por elegir Tecnovaris.",
     "purchaseAdminSubject": "[FWD] Nueva compra — Tecnovaris",
     "purchaseAdminTitle": "Nueva compra registrada",
     "name": "Nombre",
