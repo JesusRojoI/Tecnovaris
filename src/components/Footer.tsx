@@ -71,7 +71,6 @@ export function Footer() {
           <div className="pay">
             <span>{t("footer.secure")}</span>
             <PayBadge src="/visa.svg" label="Visa" />
-            <PayBadge src="/etomin.svg" label="Etomin" />
             <PayBadge src="/mastercard.svg" label="Mastercard" />
           </div>
         </div>
