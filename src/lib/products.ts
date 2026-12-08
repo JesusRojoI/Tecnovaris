@@ -39,8 +39,8 @@ export const products: Product[] = [
       en: "Instant Response Micro-Activation",
     },
     description: {
-      es: "Una solución sencilla que contesta los mensajes más comunes de forma automática, sin que nadie tenga que intervenir.",
-      en: "A simple setup that replies to routine messages on its own, without anyone stepping in.",
+      es: "Tu negocio puede contestar lo más habitual al instante con reglas simples, sin depender de que una persona esté pendiente.",
+      en: "A few simple rules are enough to answer the questions you get most often, the moment they arrive — no staff member has to be on hand.",
     },
     result: {
       es: "La empresa atiende al instante las preguntas frecuentes sin depender de que alguien responda.",
@@ -83,8 +83,8 @@ export const products: Product[] = [
       en: "Autonomous Inbound Request Sorting",
     },
     description: {
-      es: "Una herramienta que clasifica por sí sola los mensajes y solicitudes que llegan a tu empresa.",
-      en: "A tool that sorts incoming messages and requests for your company automatically.",
+      es: "En lugar de revisar una bandeja desordenada, tu equipo ve las solicitudes ya agrupadas según su tipo.",
+      en: "Instead of digging through a messy inbox, your team sees requests already grouped by what they are about.",
     },
     result: {
       es: "Los mensajes llegan agrupados por categoría en lugar de forma desordenada.",
@@ -116,8 +116,8 @@ export const products: Product[] = [
       en: "Scheduled Messaging Architecture",
     },
     description: {
-      es: "Organiza los envíos de mensajes para cada etapa del proceso de ventas.",
-      en: "It organizes when messages go out during each stage of the sales cycle.",
+      es: "Define qué se comunica en cada fase de la venta y deja que los envíos ocurran en el momento oportuno.",
+      en: "Decide what gets communicated at each stage of a sale and let the messages go out at the right time.",
     },
     result: {
       es: "Los clientes reciben seguimiento automático sin que tu equipo lo haga a mano.",
@@ -149,8 +149,8 @@ export const products: Product[] = [
       en: "Lead Capture & Filtering Engine",
     },
     description: {
-      es: "Detecta y separa los prospectos con potencial de los contactos que no califican.",
-      en: "It spots genuine prospects and filters out contacts that don't qualify.",
+      es: "De todos los contactos que entran, solo pasan los que de verdad podrían comprar; el resto queda fuera del camino del equipo comercial.",
+      en: "Of all the contacts that come in, only those likely to buy are passed along; the rest never reach your sales team.",
     },
     result: {
       es: "Únicamente los contactos con posibilidades de negocio llegan al equipo comercial.",
@@ -182,8 +182,8 @@ export const products: Product[] = [
       en: "Smart Operational Reminder System",
     },
     description: {
-      es: "Alertas automáticas que previenen olvidos dentro de tu equipo.",
-      en: "Scheduled alerts that keep your team from overlooking internal tasks.",
+      es: "Las tareas pendientes avisan por sí solas cuando se acerca su fecha, para que nada se pase por alto en la rutina del equipo.",
+      en: "Pending tasks signal their own deadlines, so nothing slips through the cracks during the team's busy days.",
     },
     result: {
       es: "Las tareas se ejecutan en su plazo sin seguimiento manual.",
@@ -215,8 +215,8 @@ export const products: Product[] = [
       en: "Total Sync Across Digital Tools",
     },
     description: {
-      es: "Enlazamos tus plataformas para que los datos se actualicen entre sistemas sin intervención.",
-      en: "We link your platforms so data moves between systems on its own.",
+      es: "Cuando algo cambia en una herramienta, las demás lo reflejan solas: se acabó cargar el mismo dato en varios lugares.",
+      en: "When something changes in one tool, the others reflect it automatically — no more entering the same data in several places.",
     },
     result: {
       es: "Los datos quedan al día en cada sistema y no se repiten.",
@@ -248,8 +248,8 @@ export const products: Product[] = [
       en: "Customer Behavior Tracking System",
     },
     description: {
-      es: "Responde automáticamente según cómo actúa el cliente durante el proceso de compra.",
-      en: "It reacts automatically to how customers behave while they buy.",
+      es: "El sistema observa lo que hace cada visitante mientras decide y ajusta su respuesta a esa conducta, sin esperar instrucciones.",
+      en: "The system watches how each visitor behaves while deciding and adapts its reply to those actions on its own.",
     },
     result: {
       es: "El sistema reacciona solo a las acciones del cliente.",
@@ -281,8 +281,8 @@ export const products: Product[] = [
       en: "Multichannel Automation Infrastructure",
     },
     description: {
-      es: "Unifica varios canales de comunicación en una sola operación automática.",
-      en: "Several communication channels are brought together into one automated workflow.",
+      es: "Correo, WhatsApp, formularios y otros canales dejan de trabajar por separado: todos alimentan el mismo flujo de trabajo.",
+      en: "Email, WhatsApp, forms and other channels stop working in isolation: they all feed one shared workflow.",
     },
     result: {
       es: "Los canales operan de forma conjunta, como una sola unidad.",
@@ -314,8 +314,8 @@ export const products: Product[] = [
       en: "Internal Process Orchestration Platform",
     },
     description: {
-      es: "Los procesos internos de tu empresa se coordinan de manera automática.",
-      en: "Internal processes across your company are coordinated automatically.",
+      es: "Las áreas de la empresa dejan de coordinarse a mano: la secuencia de tareas internas se encadena y avanza sola.",
+      en: "Departments no longer coordinate by hand: internal steps are linked together and move forward on their own.",
     },
     result: {
       es: "Los procesos internos se ejecutan solos y en orden.",
@@ -347,8 +347,8 @@ export const products: Product[] = [
       en: "Enterprise Intelligent Operations Core",
     },
     description: {
-      es: "Centraliza toda la operación de tu empresa con lógica automática y avanzada.",
-      en: "All company operations are centralized through advanced automated logic.",
+      es: "Toda la operación de la empresa pasa a un único centro de mando que decide y ejecuta las acciones con lógica propia.",
+      en: "The whole operation runs from one command hub that makes and carries out decisions using automated logic.",
     },
     result: {
       es: "Tu empresa funciona con un sistema central que ejecuta y coordina las decisiones.",
