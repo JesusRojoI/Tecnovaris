@@ -6,7 +6,7 @@ import { useCart } from "@/components/CartProvider";
 import { useLanguage } from "@/components/LanguageProvider";
 import { CUSTOM_PRODUCT_ID, formatPrice, type Product } from "@/lib/products";
 
-export function ProductCard({ product }: { product: Product }) {
+export function ProductCard({ product, showDescription = true }: { product: Product; showDescription?: boolean }) {
   const { lang, t } = useLanguage();
   const { add } = useCart();
 
@@ -19,7 +19,7 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="card__body">
         <div className="card__tier">{product.tier[lang]}</div>
         <h3>{product.title[lang]}</h3>
-        {product.description[lang] && <p className="card__desc">{product.description[lang]}</p>}
+        {showDescription && product.description[lang] && <p className="card__desc">{product.description[lang]}</p>}
         <div className="card__price">
           {product.id === CUSTOM_PRODUCT_ID ? (
             <span className="amt">{t("common.customPrice")}</span>

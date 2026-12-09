@@ -159,7 +159,7 @@ export default function HomePage() {
           <div className="cards">
             {products.map((product, i) => (
               <Reveal key={product.id} delay={(i % 3) * 60}>
-                <ProductCard product={product} />
+                <ProductCard product={product} showDescription={false} />
               </Reveal>
             ))}
           </div>
